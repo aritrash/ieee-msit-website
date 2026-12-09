@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#00629B">
+    <meta name="description" content="IEEE Computer Society MSIT Student Chapter — technical committees, events, leadership, and computing resources.">
+    <title>IEEE Computer Society | MSIT Student Chapter</title>
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/cs.css">
+</head>
+<body>
+
+    <!-- ==============================
+         NAVBAR
+         ============================== -->
+
+    <header class="cs-header">
+        <nav class="navbar cs-navbar" aria-label="Main navigation">
+            <a href="index.html" class="navbar__brand">
+                <img src="assets/images/logo.png" alt="IEEE MSIT Student Chapter" class="navbar__logo">
+            </a>
+
+            <div class="navbar__menu">
+                <a href="index.html" class="navbar__link">Home</a>
+                <a href="#about-cs" class="navbar__link navbar__link--active">About CS</a>
+                <a href="#events" class="navbar__link">Events</a>
+                <a href="#team" class="navbar__link">Executive Committee</a>
+                <a href="#resources" class="navbar__link">Resources</a>
+                <a href="#join" class="navbar__link">Membership</a>
+            </div>
+
+            <button class="navbar__toggle" type="button" aria-label="Open navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+
+    <!-- ==============================
+         HERO (preserved; video background added)
+         ============================== -->
+
+    <main>
+
+        <section class="cs-hero" id="home">
+            <div class="cs-hero__background">
+                <video class="cs-hero__video" autoplay muted loop playsinline poster="assets/images/ieee-cs-w.png">
+                    <source src="assets/videos/cs.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="cs-hero__overlay"></div>
+
+            <div class="cs-hero__content">
+                <img src="assets/images/ieee-cs-w.png" alt="IEEE Computer Society MSIT Student Chapter" class="cs-hero__logo">
+
+                <h1>
+                    IEEE <span>Computer</span><br>
+                    Society
+                </h1>
+
+                <p class="cs-hero__description">
+                    IEEE MSIT Student Chapter — Computer Society. A technical chapter of the Institute of Electrical and Electronics Engineers at Meghnad Saha Institute of Technology.
+                </p>
+
+                <div class="cs-hero__actions">
+                    <a href="#about-cs" class="button button--cs">
+                        About the Society <span>&nearr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==============================
+             ABOUT IEEE COMPUTER SOCIETY
+             ============================== -->
+
+        <section class="cs-about" id="about-cs">
+            <div class="container">
+                <div class="cs-about__container">
+                    <div class="cs-about__content reveal">
+                        <span class="section-eyebrow">About the Society</span>
+
+                        <h2>
+                            Advancing the theory and
+                            <span>practice of computing.</span>
+                        </h2>
+
+                        <p class="cs-about__lead">
+                            The IEEE Computer Society is the premier community for computing professionals,
+                            dedicated to advancing computer science and engineering worldwide.
+                        </p>
+
+                        <p class="cs-about__description">
+                            The IEEE Computer Society MSIT Student Chapter brings this mission to our campus.
+                            We foster technical excellence through student-led committees, hands-on workshops,
+                            research collaboration, and professional development — preparing members to shape
+                            the future of computing.
+                        </p>
+
+                        <a href="#committees" class="cs-about__link">
+                            View Technical Committees <span>&nearr;</span>
+                        </a>
+                    </div>
+
+                    <div class="cs-about__card reveal">
+                        <h4>Our Focus</h4>
+                        <p>Technical skill development across core computing domains.</p>
+
+                        <h4>Our Community</h4>
+                        <p>A collaborative network of students, researchers, and industry professionals.</p>
+
+                        <h4>Our Impact</h4>
+                        <p>Events, projects, and publications that contribute to the global IEEE community.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==============================
+             EVENTS
+             ============================== -->
+
+        <section class="cs-events" id="events">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">Upcoming Events</span>
+                    <h2>Technical <span>activities.</span></h2>
+                    <p>
+                        Workshops, hackathons, technical talks, and research sessions organized by our committees.
+                    </p>
+                </div>
+
+                <div class="cs-events__grid">
+                    <article class="cs-event reveal">
+                        <div class="cs-event__meta">
+                            <div class="cs-event__date">
+                                <span class="cs-event__day">15</span>
+                                <span class="cs-event__month">Oct</span>
+                            </div>
+                            <span class="cs-event__type">Workshop</span>
+                        </div>
+                        <div class="cs-event__content">
+                            <h3>Introduction to Machine Learning</h3>
+                            <p>A hands-on session covering ML fundamentals, model training, and evaluation using Python.</p>
+                            <div class="cs-event__footer">
+                                <span style="color:var(--cs-text-muted);font-size:0.82rem;">CS Committee</span>
+                                <a href="#">Register &nearr;</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="cs-event reveal">
+                        <div class="cs-event__meta">
+                            <div class="cs-event__date">
+                                <span class="cs-event__day">22</span>
+                                <span class="cs-event__month">Oct</span>
+                            </div>
+                            <span class="cs-event__type">Talk</span>
+                        </div>
+                        <div class="cs-event__content">
+                            <h3>Cybersecurity in Practice</h3>
+                            <p>Industry perspectives on securing digital infrastructure and protecting user privacy.</p>
+                            <div class="cs-event__footer">
+                                <span style="color:var(--cs-text-muted);font-size:0.82rem;">Cybersecurity Committee</span>
+                                <a href="#">Register &nearr;</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="cs-event reveal">
+                        <div class="cs-event__meta">
+                            <div class="cs-event__date">
+                                <span class="cs-event__day">05</span>
+                                <span class="cs-event__month">Nov</span>
+                            </div>
+                            <span class="cs-event__type">Hackathon</span>
+                        </div>
+                        <div class="cs-event__content">
+                            <h3>Code MSIT 2025</h3>
+                            <p>A 24-hour hackathon where students build solutions to real-world challenges.</p>
+                            <div class="cs-event__footer">
+                                <span style="color:var(--cs-text-muted);font-size:0.82rem;">All Committees</span>
+                                <a href="#">Register &nearr;</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="cs-event reveal">
+                        <div class="cs-event__meta">
+                            <div class="cs-event__date">
+                                <span class="cs-event__day">12</span>
+                                <span class="cs-event__month">Nov</span>
+                            </div>
+                            <span class="cs-event__type">Session</span>
+                        </div>
+                        <div class="cs-event__content">
+                            <h3>Research Methodologies</h3>
+                            <p>Approaching technical inquiry, literature review, and academic writing for computing.</p>
+                            <div class="cs-event__footer">
+                                <span style="color:var(--cs-text-muted);font-size:0.82rem;">Research Committee</span>
+                                <a href="#">Register &nearr;</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="cs-event reveal">
+                        <div class="cs-event__meta">
+                            <div class="cs-event__date">
+                                <span class="cs-event__day">19</span>
+                                <span class="cs-event__month">Nov</span>
+                            </div>
+                            <span class="cs-event__type">Workshop</span>
+                        </div>
+                        <div class="cs-event__content">
+                            <h3>Full-Stack Development</h3>
+                            <p>Building end-to-end web applications with modern frontend and backend technologies.</p>
+                            <div class="cs-event__footer">
+                                <span style="color:var(--cs-text-muted);font-size:0.82rem;">Software Engineering Committee</span>
+                                <a href="#">Register &nearr;</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="cs-event reveal">
+                        <div class="cs-event__meta">
+                            <div class="cs-event__date">
+                                <span class="cs-event__day">26</span>
+                                <span class="cs-event__month">Nov</span>
+                            </div>
+                            <span class="cs-event__type">Talk</span>
+                        </div>
+                        <div class="cs-event__content">
+                            <h3>AI Ethics & Society</h3>
+                            <p>Responsible AI development, bias mitigation, and societal impact of intelligent systems.</p>
+                            <div class="cs-event__footer">
+                                <span style="color:var(--cs-text-muted);font-size:0.82rem;">AI Committee</span>
+                                <a href="#">Register &nearr;</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==============================
+             EXECUTIVE COMMITTEE
+             ============================== -->
+
+        <section class="cs-team" id="team">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">Leadership</span>
+                    <h2>Executive <span>Committee.</span></h2>
+                    <p>
+                        Student leaders guiding the chapter's technical direction and operations.
+                    </p>
+                </div>
+
+                <div class="cs-team__grid">
+                    <article class="cs-member reveal">
+                        <div class="cs-member__photo">
+                            <img src="assets/images/logo.png" alt="Chair">
+                        </div>
+                        <div class="cs-member__content">
+                            <h3>Aarav Sharma</h3>
+                            <div class="cs-member__role">Chair</div>
+                            <p>Leads chapter strategy, external partnerships, and overall coordination of technical activities.</p>
+                            <div class="cs-member__socials">
+                                <a href="#" class="footer__social-link footer__social-link--linkedin" aria-label="LinkedIn">
+                                    <img src="assets/images/linkedin.webp" alt="LinkedIn" class="footer__social-icon">
+                                </a>
+                                <a href="mailto:ieeecs@msit.ac.in" class="footer__social-link footer__social-link--email" aria-label="Email">
+                                    <svg class="footer__social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="cs-member reveal">
+                        <div class="cs-member__photo">
+                            <img src="assets/images/logo.png" alt="Vice Chair">
+                        </div>
+                        <div class="cs-member__content">
+                            <h3>Sneha Reddy</h3>
+                            <div class="cs-member__role">Vice Chair</div>
+                            <p>Supports committee operations and oversees event planning and member engagement.</p>
+                            <div class="cs-member__socials">
+                                <a href="#" class="footer__social-link footer__social-link--linkedin" aria-label="LinkedIn">
+                                    <img src="assets/images/linkedin.webp" alt="LinkedIn" class="footer__social-icon">
+                                </a>
+                                <a href="mailto:ieeecs@msit.ac.in" class="footer__social-link footer__social-link--email" aria-label="Email">
+                                    <svg class="footer__social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="cs-member reveal">
+                        <div class="cs-member__photo">
+                            <img src="assets/images/logo.png" alt="Secretary">
+                        </div>
+                        <div class="cs-member__content">
+                            <h3>Rohan Mehta</h3>
+                            <div class="cs-member__role">Secretary</div>
+                            <p>Manages documentation, meeting records, and internal communications across committees.</p>
+                            <div class="cs-member__socials">
+                                <a href="#" class="footer__social-link footer__social-link--linkedin" aria-label="LinkedIn">
+                                    <img src="assets/images/linkedin.webp" alt="LinkedIn" class="footer__social-icon">
+                                </a>
+                                <a href="mailto:ieeecs@msit.ac.in" class="footer__social-link footer__social-link--email" aria-label="Email">
+                                    <svg class="footer__social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="cs-member reveal">
+                        <div class="cs-member__photo">
+                            <img src="assets/images/logo.png" alt="Treasurer">
+                        </div>
+                        <div class="cs-member__content">
+                            <h3>Ishita Verma</h3>
+                            <div class="cs-member__role">Treasurer</div>
+                            <p>Handles chapter budgeting, sponsorships, and financial planning for events.</p>
+                            <div class="cs-member__socials">
+                                <a href="#" class="footer__social-link footer__social-link--linkedin" aria-label="LinkedIn">
+                                    <img src="assets/images/linkedin.webp" alt="LinkedIn" class="footer__social-icon">
+                                </a>
+                                <a href="mailto:ieeecs@msit.ac.in" class="footer__social-link footer__social-link--email" aria-label="Email">
+                                    <svg class="footer__social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="cs-member reveal">
+                        <div class="cs-member__photo">
+                            <img src="assets/images/logo.png" alt="Technical Lead">
+                        </div>
+                        <div class="cs-member__content">
+                            <h3>Kabir Singh</h3>
+                            <div class="cs-member__role">Technical Lead</div>
+                            <p>Guides the technical direction of committees and oversees project quality.</p>
+                            <div class="cs-member__socials">
+                                <a href="#" class="footer__social-link footer__social-link--linkedin" aria-label="LinkedIn">
+                                    <img src="assets/images/linkedin.webp" alt="LinkedIn" class="footer__social-icon">
+                                </a>
+                                <a href="mailto:ieeecs@msit.ac.in" class="footer__social-link footer__social-link--email" aria-label="Email">
+                                    <svg class="footer__social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="cs-member reveal">
+                        <div class="cs-member__photo">
+                            <img src="assets/images/logo.png" alt="Outreach Lead">
+                        </div>
+                        <div class="cs-member__content">
+                            <h3>Ananya Pillai</h3>
+                            <div class="cs-member__role">Outreach Lead</div>
+                            <p>Drives membership growth, industry connect, and community outreach initiatives.</p>
+                            <div class="cs-member__socials">
+                                <a href="#" class="footer__social-link footer__social-link--linkedin" aria-label="LinkedIn">
+                                    <img src="assets/images/linkedin.webp" alt="LinkedIn" class="footer__social-icon">
+                                </a>
+                                <a href="mailto:ieeecs@msit.ac.in" class="footer__social-link footer__social-link--email" aria-label="Email">
+                                    <svg class="footer__social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==============================
+             RESOURCES
+             ============================== -->
+
+        <section class="cs-resources" id="resources">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-eyebrow">Resources</span>
+                    <h2>Computing <span>resources.</span></h2>
+                    <p>
+                        IEEE publications, standards, and student opportunities for chapter members.
+                    </p>
+                </div>
+
+                <div class="cs-resources__grid">
+                    <article class="cs-resource reveal">
+                        <img src="assets/images/IEEEXplore.jpeg" alt="IEEE Xplore" class="cs-resource__image">
+                        <h3>IEEE Xplore Digital Library</h3>
+                        <p>Access to millions of technical documents, journals, and conference papers in computing.</p>
+                        <a href="https://ieeexplore.ieee.org/" target="_blank" rel="noopener noreferrer">Visit IEEE Xplore &nearr;</a>
+                    </article>
+
+                    <article class="cs-resource reveal">
+                        <img src="assets/images/IEEESA.jpg" alt="IEEE Standards" class="cs-resource__image">
+                        <h3>IEEE Standards</h3>
+                        <p>Globally recognized standards that drive innovation in computing and engineering.</p>
+                        <a href="https://standards.ieee.org/" target="_blank" rel="noopener noreferrer">Browse Standards &nearr;</a>
+                    </article>
+
+                    <article class="cs-resource reveal">
+                        <div class="cs-resource__image--wrap">
+                            <img src="assets/images/cs.png" alt="IEEE Computer Society" class="cs-resource__image cs-resource__image--transparent">
+                        </div>
+                        <h3>IEEE Computer Society</h3>
+                        <p>The global home for computing professionals — publications, conferences, and communities.</p>
+                        <a href="https://www.computer.org/" target="_blank" rel="noopener noreferrer">Visit CS Website &nearr;</a>
+                    </article>
+
+                    <article class="cs-resource reveal">
+                        <img src="assets/images/IEEEStudents.jpeg" alt="IEEE Students" class="cs-resource__image">
+                        <h3>IEEE Student Membership</h3>
+                        <p>Join IEEE as a student member and access exclusive opportunities and resources.</p>
+                        <a href="https://students.ieee.org/" target="_blank" rel="noopener noreferrer">Student Portal &nearr;</a>
+                    </article>
+
+                    <article class="cs-resource reveal">
+                        <img src="assets/images/IEEEMSIT.png" alt="MSIT Chapter Portal" class="cs-resource__image">
+                        <h3>MSIT Chapter Portal</h3>
+                        <p>Chapter announcements, committee updates, and member-exclusive content.</p>
+                        <a href="index.html">Chapter Home &nearr;</a>
+                    </article>
+
+                    <article class="cs-resource reveal">
+                        <img src="assets/images/IEEEEMBS.jpeg" alt="EMBS Society" class="cs-resource__image">
+                        <h3>EMBS Society</h3>
+                        <p>IEEE Engineering in Medicine & Biology Society chapter at MSIT.</p>
+                        <a href="embs/index.html">Visit EMBS &nearr;</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==============================
+             MEMBERSHIP CTA
+             ============================== -->
+
+        <section class="cs-join" id="join">
+            <div class="cs-join__container reveal">
+                <span class="section-eyebrow">Become a Member</span>
+
+                <h2>
+                    Join IEEE Computer Society<br>
+                    <span>MSIT Chapter.</span>
+                </h2>
+
+                <p>
+                    Be part of a technical community that advances computing through learning, collaboration,
+                    and innovation. Open to all MSIT students passionate about technology.
+                </p>
+
+                <a href="https://www.computer.org/" target="_blank" rel="noopener noreferrer" class="button button--cs">
+                    Explore IEEE Computer Society <span>&nearr;</span>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ==============================
+         FOOTER
+         ============================== -->
+
+    <footer class="footer cs-footer">
+        <div class="footer__container">
+
+            <!-- CHAPTER BRANDING -->
+            <div class="footer__brand">
+                <a href="index.html" class="footer__logo-link">
+                    <img src="assets/images/logo.png" alt="IEEE MSIT Student Chapter" class="footer__logo">
+                </a>
+
+                <p class="footer__description">
+                    IEEE Computer Society MSIT Student Chapter is a technical chapter of the Institute of Electrical
+                    and Electronics Engineers at Meghnad Saha Institute of Technology, dedicated to advancing
+                    computing technology through learning, research, and collaboration.
+                </p>
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div class="footer__column">
+                <h3 class="footer__heading">Explore</h3>
+                <ul class="footer__links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about-ieee">About IEEE</a></li>
+                    <li><a href="#about-cs">About CS</a></li>
+                    <li><a href="#events">Events</a></li>
+                </ul>
+            </div>
+
+            <!-- IEEE RESOURCES -->
+            <div class="footer__column">
+                <h3 class="footer__heading">IEEE Resources</h3>
+                <ul class="footer__links">
+                    <li><a href="https://www.ieee.org/" target="_blank" rel="noopener noreferrer">IEEE Global</a></li>
+                    <li><a href="https://www.computer.org/" target="_blank" rel="noopener noreferrer">IEEE Computer Society</a></li>
+                    <li><a href="https://students.ieee.org/" target="_blank" rel="noopener noreferrer">IEEE Students</a></li>
+                    <li><a href="embs/index.html">IEEE EMBS</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer__bottom">
+            <div class="footer__bottom-container">
+                <p>&copy; <span id="footer-year"></span> IEEE MSIT Student Chapter. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- ==============================
+         JAVASCRIPT
+         ============================== -->
+
+    <script src="js/main.js"></script>
+    <script src="js/cs.js"></script>
+
+</body>
+</html>
