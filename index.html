@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#00629B">
+    <meta name="description" content="Discover IEEE MSIT Student Chapter, its technical societies, research initiatives, events, and student-led innovations.">
+    <title>IEEE MSIT Student Chapter</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <main>
+        <section class="hero" id="home">
+            <video class="hero__video" autoplay muted loop playsinline poster="assets/images/hero-poster.jpg" aria-hidden="true">
+                <source src="assets/videos/hero.mp4" type="video/mp4">
+            </video>
+
+            <div class="hero__overlay" aria-hidden="true"></div>
+
+            <header class="navbar">
+				<a href="#home" class="navbar__brand" aria-label="IEEE MSIT Student Chapter Home">
+					<img src="assets/images/logo.png" alt="IEEE MSIT Student Chapter" class="navbar__logo">
+				</a>
+
+                <button class="navbar__toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navbar-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <nav class="navbar__menu" id="navbar-menu" aria-label="Main navigation">
+                    <a href="#home" class="navbar__link navbar__link--active">Home</a>
+                    <a href="cs/index.html" class="navbar__link">IEEE CS</a>
+                    <a href="embs/index.html" class="navbar__link">IEEE EMBS</a>
+                </nav>
+            </header>
+
+            <div class="hero__content">
+                <h1>Advancing Technology.<br><span>Inspiring Innovation.</span></h1>
+                <p class="hero__description">A community of curious minds, aspiring engineers, and innovators shaping the future through technology.</p>
+
+                <div class="hero__actions">
+                    <a href="cs/index.html" class="button button--cs">Explore IEEE CS <span aria-hidden="true">↗</span></a>
+                    <a href="embs/index.html" class="button button--outline">Explore IEEE EMBS <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+
+            <a href="#intro" class="hero__scroll" aria-label="Scroll to discover the chapter">
+                <span>SCROLL TO DISCOVER</span>
+                <span class="hero__scroll-line" aria-hidden="true"></span>
+            </a>
+        </section>
+        
+        <section class="ieee-global" id="about-ieee">
+			<div class="ieee-global__container">
+				<div class="ieee-global__content">
+				    <span class="section-eyebrow">ABOUT IEEE</span>
+
+				    <h2>Technology moves the world. <span>IEEE helps move it forward.</span></h2>
+
+				    <p class="ieee-global__lead">
+				        At the intersection of engineering, science, and innovation lies IEEE —
+				        a global community dedicated to advancing technology for the benefit of humanity.
+				    </p>
+
+				    <p>
+				        From the foundations of modern computing and global communication
+				        networks to emerging fields such as artificial intelligence,
+				        biomedical engineering, and sustainable technologies, IEEE
+				        contributes to the advancement of knowledge that shapes our world.
+				    </p>
+
+				    <p>
+				        Through its technical publications, international conferences,
+				        educational initiatives, and globally recognised standards,
+				        IEEE empowers researchers, engineers, and students to explore
+				        new frontiers and transform ideas into meaningful progress.
+				    </p>
+
+				    <a href="https://www.ieee.org/" class="ieee-global__link" target="_blank" rel="noopener noreferrer">
+				        Discover IEEE <span aria-hidden="true">↗</span>
+				    </a>
+				</div>
+
+				<div class="ieee-global__visual">
+				    <img src="assets/images/ieee-global.webp" alt="A visual representation of global technological innovation and interconnected systems" loading="lazy">
+
+				    <div class="ieee-global__visual-caption">
+				        <span>GLOBAL COMMUNITY</span>
+				        <span>ADVANCING TECHNOLOGY FOR HUMANITY</span>
+				    </div>
+				</div>
+			</div>
+		</section>
+
+        <section class="intro" id="intro">
+			<div class="intro__container">
+				<div class="intro__content">
+				    <span class="section-eyebrow">WHO WE ARE</span>
+				    <h2>Engineering a better <span>tomorrow.</span></h2>
+				    <p class="intro__lead">A community of innovators, engineers, and aspiring technologists.</p>
+				    <p class="intro__description">The IEEE MSIT Student Chapter brings together students passionate about engineering, research, and technological innovation. Through our technical societies, collaborative projects, workshops, and professional development initiatives, we empower students to explore emerging technologies and contribute to the global engineering community.</p>
+				    <a href="#home" class="intro__link">Explore our societies <span>&nearr;</span></a>
+				</div>
+
+				<div class="intro__visual">
+				    <div class="intro__carousel" id="intro-carousel" aria-label="IEEE MSIT Student Chapter activities">
+				        <div class="intro__carousel-track">
+				            <div class="intro__slide">
+				                <img src="assets/images/intro/ieee-event-1.jpg" alt="IEEE MSIT Student Chapter event">
+				            </div>
+				            <div class="intro__slide">
+				                <img src="assets/images/intro/ieee-event-2.jpg" alt="IEEE MSIT Student Chapter technical activity">
+				            </div>
+				            <div class="intro__slide">
+				                <img src="assets/images/intro/ieee-event-3.jpg" alt="IEEE MSIT Student Chapter members">
+				            </div>
+				        </div>
+
+				        <button class="intro__carousel-control intro__carousel-control--prev" type="button" aria-label="Previous image">&larr;</button>
+				        <button class="intro__carousel-control intro__carousel-control--next" type="button" aria-label="Next image">&rarr;</button>
+
+				        <div class="intro__carousel-indicators" aria-label="Carousel navigation">
+				            <button class="intro__indicator is-active" type="button" aria-label="Show image 1" aria-current="true"></button>
+				            <button class="intro__indicator" type="button" aria-label="Show image 2"></button>
+				            <button class="intro__indicator" type="button" aria-label="Show image 3"></button>
+				        </div>
+				    </div>
+				</div>
+			</div>
+		</section>
+    </main>
+	<!-- ==============================
+		 FOOTER
+		 ============================== -->
+
+	<footer class="footer">
+		<div class="footer__container">
+
+		    <!-- CHAPTER BRANDING -->
+		    <div class="footer__brand">
+		        <a href="index.html" class="footer__logo-link">
+		            <img src="assets/images/logo.png" alt="IEEE MSIT Student Chapter" class="footer__logo">
+		        </a>
+
+		        <p class="footer__description">
+		            IEEE MSIT Student Chapter is a community of aspiring engineers and innovators dedicated to advancing technology, fostering research, and building a better tomorrow.
+		        </p>
+		    </div>
+
+		    <!-- QUICK LINKS -->
+		    <div class="footer__column">
+		        <h3 class="footer__heading">Explore</h3>
+		        <ul class="footer__links">
+		            <li><a href="index.html">Home</a></li>
+		            <li><a href="index.html#about-ieee">About IEEE</a></li>
+		            <li><a href="ieee-cs.html">IEEE Computer Society</a></li>
+		            <li><a href="ieee-embs.html">IEEE EMBS</a></li>
+		        </ul>
+		    </div>
+
+		    <!-- IEEE RESOURCES -->
+		    <div class="footer__column">
+		        <h3 class="footer__heading">IEEE Resources</h3>
+		        <ul class="footer__links">
+		            <li><a href="https://www.ieee.org/" target="_blank" rel="noopener noreferrer">IEEE Global</a></li>
+		            <li><a href="https://www.computer.org/" target="_blank" rel="noopener noreferrer">IEEE Computer Society</a></li>
+		            <li><a href="https://www.embs.org/" target="_blank" rel="noopener noreferrer">IEEE EMBS</a></li>
+		            <li><a href="https://students.ieee.org/" target="_blank" rel="noopener noreferrer">IEEE Students</a></li>
+		        </ul>
+		    </div>
+
+		    <!-- CHAPTER INFORMATION -->
+		    <div class="footer__column">
+		        <h3 class="footer__heading">Our Chapter</h3>
+		        <ul class="footer__links">
+		            <li><a href="index.html#intro">Who We Are</a></li>
+		            <li><a href="ieee-cs.html">Computer Society</a></li>
+		            <li><a href="ieee-embs.html">Engineering in Medicine & Biology</a></li>
+		        </ul>
+		    </div>
+
+		</div>
+
+		<!-- FOOTER BOTTOM -->
+		<div class="footer__bottom">
+		    <div class="footer__bottom-container">
+		        <p>&copy; <span id="footer-year"></span> IEEE MSIT Student Chapter. All rights reserved.</p>
+		    </div>
+		</div>
+	</footer>
+</body>
+</html>
