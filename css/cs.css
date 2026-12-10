@@ -129,15 +129,7 @@ img {
     left: 0;
     z-index: 100;
     width: 100%;
-    background: transparent;
-    transition: background var(--transition), box-shadow var(--transition);
-}
-
-.cs-header.scrolled {
-    background: var(--ieee-blue) !important;
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+    transition: box-shadow var(--transition);
 }
 
 .cs-navbar {
@@ -146,7 +138,13 @@ img {
     align-items: center;
     justify-content: space-between;
     padding: 0 var(--section-pad-x);
-    background: transparent !important;
+    background: transparent;
+    transition: background var(--transition), box-shadow var(--transition);
+}
+
+.cs-header.scrolled .cs-navbar {
+    background: var(--ieee-blue);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
 }
 
 .cs-navbar .navbar__brand {
@@ -1302,10 +1300,14 @@ img {
 @media (max-width: 768px) {
     .cs-header {
         position: fixed;
-        background: rgba(255, 255, 255, 0.96);
+        background: transparent;
         backdrop-filter: blur(18px);
         -webkit-backdrop-filter: blur(18px);
-        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    }
+
+    .cs-header.scrolled .cs-navbar {
+        background: var(--ieee-blue);
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
     }
 
     .cs-navbar {
@@ -1361,7 +1363,7 @@ img {
 
     .cs-navbar .navbar__link:hover,
     .cs-navbar .navbar__link--active {
-        background: rgba(255, 255, 255, 0.08);
+        background: rgba(255, 255, 255, 0.15);
         color: var(--white);
     }
 
