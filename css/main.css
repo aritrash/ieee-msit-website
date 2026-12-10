@@ -136,10 +136,11 @@ button {
 
 .navbar__logo {
     display: block;
-    width: 300px;
+    width: 600px;
     height: auto;
-    max-height: 76px;
+    max-height: 120px;
     object-fit: contain;
+    filter: brightness(0) invert(1);
 }
 
 .navbar__menu {

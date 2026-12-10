@@ -138,6 +138,7 @@ img {
     align-items: center;
     justify-content: space-between;
     padding: 0 var(--section-pad-x);
+    margin-bottom: 50px;
     background: transparent;
     transition: background var(--transition), box-shadow var(--transition);
 }
@@ -156,10 +157,11 @@ img {
 }
 
 .cs-navbar .navbar__logo {
-    width: 190px;
+    width: 300px;
     height: auto;
-    max-height: 48px;
+    max-height: 80px;
     object-fit: contain;
+    margin-bottom: 20px;
     filter: brightness(0) invert(1);
 }
 

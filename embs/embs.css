@@ -1,0 +1,1088 @@
+/* ==============================
+   IEEE ENGINEERING IN MEDICINE & BIOLOGY SOCIETY (IEEE EMBS)
+   IEEE MSIT Student Chapter — EMBS Page Styles
+   Follows IEEE EMBS Visual Identity Guidelines
+   ============================== */
+
+:root {
+    --embs-purple: #772583;        /* Pantone 2612C */
+    --embs-purple-80: #96529A;
+    --embs-purple-60: #B17CB3;
+    --embs-purple-40: #CBA7CC;
+    --embs-purple-20: #E5D2E5;
+    --embs-blue: #00629B;          /* Pantone 3015C */
+    --embs-blue-80: #007DAE;
+    --embs-blue-60: #5D9CC3;
+    --embs-blue-40: #97BDD7;
+    --embs-blue-20: #E4E6EC;
+    --embs-cyan: #00A3E0;          /* Extended Pantone Cyan */
+    --embs-teal: #009CA6;          /* Extended Pantone 320C */
+    --embs-dark-teal: #007377;     /* Extended Pantone 322C */
+    --embs-navy: #061D35;
+    --embs-ink: #102A43;
+    --embs-muted: #526477;
+    --embs-surface: #F4F8FB;
+    --embs-border: #D9E5EE;
+}
+
+body.page-embs {
+    font-family: "Open Sans", Arial, Helvetica, sans-serif;
+    color: var(--embs-ink);
+    background: var(--white);
+}
+
+/*Override main.css's global .ieee-global mobile rule doesn't affect embs classes,
+  and ensure active EMBS navbar indicator uses EMBS palette*/
+.page-embs .navbar__link::after {
+    background: var(--embs-cyan);
+}
+
+.page-embs .navbar__link--active {
+    color: var(--white);
+}
+
+.page-embs .navbar__logo {
+    margin-left: -8px;
+}
+
+/* ==============================
+   EMBS HERO
+   ============================== */
+
+.embs-hero {
+    position: relative;
+    min-height: 92vh;
+    min-height: 92svh;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 132px 7% 96px;
+    color: var(--white);
+    background:
+        radial-gradient(circle at 82% 24%, rgba(0, 163, 224, 0.24) 0%, transparent 46%),
+        radial-gradient(circle at 18% 78%, rgba(119, 37, 131, 0.42) 0%, transparent 50%),
+        linear-gradient(135deg, #05182B 0%, #062D4D 48%, #3B1248 100%);
+}
+
+.embs-hero__grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse at 55% 45%, rgba(0, 0, 0, 0.85), transparent 80%);
+    pointer-events: none;
+}
+
+/* IEEE EMBS Spiral Watermark (>25% opacity per guideline p.13) */
+.embs-hero__spiral {
+    position: absolute;
+    right: -80px;
+    top: 52%;
+    width: clamp(320px, 40vw, 560px);
+    height: auto;
+    transform: translateY(-50%);
+    opacity: 0.36;
+    pointer-events: none;
+    user-select: none;
+}
+
+/* IEEE EMBS Helix Watermark — STRICTLY VERTICAL (never rotated/flipped per p.13) */
+.embs-hero__helix {
+    position: absolute;
+    left: 4%;
+    bottom: 64px;
+    width: clamp(88px, 8vw, 128px);
+    height: auto;
+    opacity: 0.28;
+    pointer-events: none;
+    user-select: none;
+}
+
+.embs-hero__container {
+    position: relative;
+    z-index: 2;
+    max-width: var(--container-width);
+    width: 100%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.85fr);
+    align-items: center;
+    gap: 56px;
+}
+
+.embs-hero__content {
+    animation: hero-reveal 800ms ease both;
+}
+
+.embs-hero__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 16px;
+    margin-bottom: 24px;
+    border-radius: 50px;
+    border: 1px solid rgba(141, 216, 232, 0.35);
+    background: rgba(0, 98, 155, 0.28);
+    backdrop-filter: blur(8px);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 2.2px;
+    text-transform: uppercase;
+    color: #C7EAFB;
+}
+
+.embs-hero__eyebrow-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--embs-cyan);
+    box-shadow: 0 0 10px var(--embs-cyan);
+}
+
+.embs-hero h1 {
+    font-size: clamp(2.25rem, 4.4vw, 3.85rem);
+    font-weight: 800;
+    line-height: 1.14;
+    letter-spacing: -1.4px;
+    margin-bottom: 22px;
+}
+
+.embs-hero h1 span {
+    display: block;
+    font-weight: 400;
+    color: #8ED8F8;
+    margin-top: 6px;
+}
+
+.embs-hero__lead {
+    max-width: 640px;
+    font-size: 1.04rem;
+    line-height: 1.82;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 34px;
+}
+
+.embs-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+}
+
+.embs-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 50px;
+    padding: 0 24px;
+    border-radius: 14px;
+    font-size: 0.88rem;
+    font-weight: 700;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: background var(--transition), color var(--transition), border-color var(--transition), transform var(--transition);
+}
+
+.embs-btn:hover {
+    transform: translateY(-2px);
+}
+
+.embs-btn--primary {
+    background: var(--embs-cyan);
+    color: #041A2E;
+    border-color: var(--embs-cyan);
+}
+
+.embs-btn--primary:hover {
+    background: #44C8F5;
+    border-color: #44C8F5;
+}
+
+.embs-btn--purple {
+    background: var(--embs-purple);
+    color: var(--white);
+    border-color: var(--embs-purple);
+}
+
+.embs-btn--purple:hover {
+    background: var(--embs-purple-80);
+    border-color: var(--embs-purple-80);
+}
+
+.embs-btn--ghost {
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--white);
+    border-color: rgba(255, 255, 255, 0.38);
+    backdrop-filter: blur(8px);
+}
+
+.embs-btn--ghost:hover {
+    background: var(--white);
+    color: var(--embs-purple);
+    border-color: var(--white);
+}
+
+.embs-btn--outline-dark {
+    background: transparent;
+    color: var(--embs-blue);
+    border-color: var(--embs-blue);
+}
+
+.embs-btn--outline-dark:hover {
+    background: var(--embs-blue);
+    color: var(--white);
+}
+
+/* Hero Right Panel — Official White Logo Lockup with Clear Space */
+.embs-hero__card {
+    background: rgba(6, 29, 53, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 16px;
+    padding: 40px 36px;
+    backdrop-filter: blur(14px);
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.embs-hero__logo-box {
+    padding: 18px 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.embs-hero__logo-svg {
+    width: min(100%, 290px);
+    min-width: 150px;
+    height: auto;
+    display: block;
+}
+
+.embs-hero__stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.embs-stat {
+    padding: 14px 16px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.embs-stat__value {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #8ED8F8;
+    line-height: 1.2;
+    margin-bottom: 4px;
+}
+
+.embs-stat__label {
+    display: block;
+    font-size: 0.76rem;
+    line-height: 1.45;
+    color: rgba(255, 255, 255, 0.78);
+}
+
+/* Official IEEE Wedge Design System accent bar (45 deg per guideline p.13 & p.16) */
+.embs-wedge {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 12px;
+    z-index: 3;
+    background: linear-gradient(90deg, var(--embs-purple) 0%, var(--embs-blue) 55%, var(--embs-cyan) 100%);
+}
+
+.embs-wedge::after {
+    content: "";
+    position: absolute;
+    right: 7%;
+    bottom: 12px;
+    width: 140px;
+    height: 16px;
+    background: var(--embs-cyan);
+    clip-path: polygon(16px 0, 100% 0, 100% 100%, 0 100%);
+}
+
+/* ==============================
+   SECTION JUMP SUB-NAV
+   ============================== */
+
+.embs-subnav {
+    background: var(--white);
+    border-bottom: 1px solid var(--embs-border);
+    position: sticky;
+    top: 0;
+    z-index: 9;
+}
+
+.embs-subnav__inner {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 58px;
+}
+
+.embs-subnav__links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.embs-subnav__links::-webkit-scrollbar {
+    display: none;
+}
+
+.embs-subnav__link {
+    white-space: nowrap;
+    font-size: 0.84rem;
+    font-weight: 700;
+    color: var(--embs-muted);
+    padding: 18px 0;
+    border-bottom: 2px solid transparent;
+    transition: color var(--transition), border-color var(--transition);
+}
+
+.embs-subnav__link:hover,
+.embs-subnav__link.is-active {
+    color: var(--embs-purple);
+    border-bottom-color: var(--embs-purple);
+}
+
+.embs-subnav__back {
+    white-space: nowrap;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--embs-blue);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.embs-subnav__back:hover {
+    color: var(--embs-purple);
+}
+
+/* ==============================
+   SHARED SECTION SCAFFOLDING
+   ============================== */
+
+.embs-section {
+    position: relative;
+    padding: 96px 7%;
+    overflow: hidden;
+}
+
+.embs-section--light {
+    background: var(--embs-surface);
+}
+
+.embs-section--white {
+    background: var(--white);
+}
+
+.embs-container {
+    position: relative;
+    z-index: 2;
+    max-width: var(--container-width);
+    margin: 0 auto;
+}
+
+.embs-eyebrow {
+    display: inline-block;
+    color: var(--embs-purple);
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 2.8px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.embs-section__header {
+    max-width: 720px;
+    margin-bottom: 52px;
+}
+
+.embs-section__header h2 {
+    color: var(--embs-ink);
+    font-size: clamp(1.95rem, 3.6vw, 3rem);
+    font-weight: 800;
+    line-height: 1.18;
+    letter-spacing: -1px;
+    margin-bottom: 18px;
+}
+
+.embs-section__header h2 span {
+    color: var(--embs-blue);
+}
+
+.embs-section__header p {
+    color: var(--embs-muted);
+    font-size: 1rem;
+    line-height: 1.85;
+}
+
+/* ==============================
+   SECTION 1: OVERVIEW & MISSION
+   ============================== */
+
+.embs-overview__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    align-items: center;
+    gap: 60px;
+}
+
+.embs-overview__lead {
+    font-size: 1.14rem;
+    font-weight: 700;
+    color: var(--embs-purple);
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.embs-overview__text p {
+    color: var(--embs-muted);
+    font-size: 0.96rem;
+    line-height: 1.9;
+    margin-bottom: 18px;
+}
+
+.embs-mission {
+    margin: 28px 0 30px;
+    padding: 24px 26px;
+    border-left: 4px solid var(--embs-purple);
+    background: var(--embs-surface);
+    border-radius: 0 12px 12px 0;
+}
+
+.embs-mission__title {
+    font-size: 0.84rem;
+    font-weight: 800;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    color: var(--embs-blue);
+    margin-bottom: 10px;
+}
+
+.embs-mission p {
+    margin: 0 !important;
+    color: var(--embs-ink) !important;
+    font-size: 0.96rem;
+    line-height: 1.8;
+}
+
+.embs-overview__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+}
+
+/* Identity Lockup Showcase Card — Crisp White Background (Page 4, 6, 7 compliant) */
+.embs-identity-card {
+    position: relative;
+    background: var(--white);
+    border: 1px solid var(--embs-border);
+    border-radius: 16px;
+    padding: 40px 34px;
+    box-shadow: 0 18px 46px rgba(6, 29, 53, 0.06);
+    overflow: hidden;
+}
+
+.embs-identity-card__spiral {
+    position: absolute;
+    right: -65px;
+    bottom: -65px;
+    width: 220px;
+    opacity: 0.3;
+    pointer-events: none;
+}
+
+.embs-identity-card__primary {
+    padding: 24px 16px 32px;
+    display: flex;
+    justify-content: center;
+    border-bottom: 1px solid var(--embs-border);
+}
+
+.embs-identity-card__primary img {
+    width: min(100%, 275px);
+    min-width: 100px;
+    height: auto;
+    display: block;
+}
+
+.embs-identity-card__lockup {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    padding: 28px 10px 12px;
+}
+
+.embs-identity-card__lockup-embs {
+    width: min(56%, 215px);
+    min-width: 150px;
+    height: auto;
+    display: block;
+}
+
+.embs-identity-card__divider {
+    width: 1.5px;
+    height: 46px;
+    background: var(--embs-blue);
+    opacity: 0.65;
+    flex-shrink: 0;
+}
+
+.embs-identity-card__lockup-ieee {
+    width: min(32%, 120px);
+    min-width: 100px;
+    height: auto;
+    display: block;
+}
+
+/* ==============================
+   SECTION 2: THREE CORE PILLARS
+   ============================== */
+
+.embs-pillars__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.embs-pillar {
+    background: var(--white);
+    border: 1px solid var(--embs-border);
+    border-radius: 16px;
+    padding: 34px 30px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.embs-pillar:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 36px rgba(6, 29, 53, 0.08);
+    border-color: var(--embs-blue-40);
+}
+
+.embs-pillar__accent {
+    width: 48px;
+    height: 4px;
+    border-radius: 2px;
+    margin-bottom: 22px;
+}
+
+.embs-pillar--purple .embs-pillar__accent { background: var(--embs-purple); }
+.embs-pillar--blue .embs-pillar__accent   { background: var(--embs-blue); }
+.embs-pillar--teal .embs-pillar__accent   { background: var(--embs-dark-teal); }
+
+.embs-pillar__kicker {
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--embs-muted);
+    margin-bottom: 8px;
+}
+
+.embs-pillar h3 {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--embs-ink);
+    margin-bottom: 14px;
+}
+
+.embs-pillar p {
+    color: var(--embs-muted);
+    font-size: 0.94rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.embs-pillar__list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 18px;
+    border-top: 1px solid var(--embs-border);
+}
+
+.embs-pillar__list li {
+    position: relative;
+    padding-left: 18px;
+    font-size: 0.87rem;
+    font-weight: 600;
+    color: var(--embs-ink);
+    line-height: 1.5;
+}
+
+.embs-pillar__list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--embs-cyan);
+}
+
+.embs-pillar--purple .embs-pillar__list li::before { background: var(--embs-purple); }
+.embs-pillar--blue .embs-pillar__list li::before   { background: var(--embs-blue); }
+.embs-pillar--teal .embs-pillar__list li::before   { background: var(--embs-dark-teal); }
+
+/* ==============================
+   SECTION 3: BIOMEDICAL FOCUS AREAS
+   ============================== */
+
+.embs-domains__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.embs-domain-card {
+    background: var(--embs-surface);
+    border: 1px solid var(--embs-border);
+    border-radius: 14px;
+    padding: 30px 26px;
+    transition: background var(--transition), border-color var(--transition), transform var(--transition);
+}
+
+.embs-domain-card:hover {
+    background: var(--white);
+    border-color: var(--embs-purple-60);
+    transform: translateY(-3px);
+}
+
+.embs-domain-card__icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--embs-purple-20);
+    color: var(--embs-purple);
+    margin-bottom: 18px;
+}
+
+.embs-domain-card:nth-child(2n) .embs-domain-card__icon {
+    background: rgba(0, 98, 155, 0.12);
+    color: var(--embs-blue);
+}
+
+.embs-domain-card:nth-child(3n) .embs-domain-card__icon {
+    background: #C7E1E2;
+    color: var(--embs-dark-teal);
+}
+
+.embs-domain-card h3 {
+    font-size: 1.12rem;
+    font-weight: 800;
+    color: var(--embs-ink);
+    line-height: 1.35;
+    margin-bottom: 10px;
+}
+
+.embs-domain-card p {
+    color: var(--embs-muted);
+    font-size: 0.9rem;
+    line-height: 1.75;
+    margin-bottom: 14px;
+}
+
+.embs-domain-card__tag {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: var(--embs-blue);
+    background: rgba(0, 98, 155, 0.08);
+    padding: 5px 10px;
+    border-radius: 50px;
+}
+
+/* ==============================
+   SECTION 4: PUBLICATIONS EXPLORER
+   ============================== */
+
+.embs-pubs__controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.embs-filter-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.embs-filter-btn {
+    padding: 10px 18px;
+    border-radius: 50px;
+    border: 1px solid var(--embs-border);
+    background: var(--white);
+    color: var(--embs-muted);
+    font-size: 0.84rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background var(--transition), color var(--transition), border-color var(--transition);
+}
+
+.embs-filter-btn:hover {
+    border-color: var(--embs-blue);
+    color: var(--embs-blue);
+}
+
+.embs-filter-btn.is-active {
+    background: var(--embs-purple);
+    border-color: var(--embs-purple);
+    color: var(--white);
+}
+
+.embs-pubs__count {
+    font-size: 0.84rem;
+    font-weight: 700;
+    color: var(--embs-muted);
+}
+
+.embs-pubs__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.embs-pub-card {
+    background: var(--white);
+    border: 1px solid var(--embs-border);
+    border-left: 4px solid var(--embs-blue);
+    border-radius: 10px;
+    padding: 20px 22px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    transition: border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+}
+
+.embs-pub-card[data-category="flagship"] {
+    border-left-color: var(--embs-purple);
+}
+
+.embs-pub-card[data-category="journal"] {
+    border-left-color: var(--embs-teal);
+}
+
+.embs-pub-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(6, 29, 53, 0.06);
+}
+
+.embs-pub-card.is-hidden {
+    display: none;
+}
+
+.embs-pub-card__type {
+    display: inline-block;
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--embs-purple);
+    margin-bottom: 6px;
+}
+
+.embs-pub-card[data-category="transactions"] .embs-pub-card__type {
+    color: var(--embs-blue);
+}
+
+.embs-pub-card[data-category="journal"] .embs-pub-card__type {
+    color: var(--embs-dark-teal);
+}
+
+.embs-pub-card h3 {
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: var(--embs-ink);
+    line-height: 1.45;
+    margin-bottom: 6px;
+}
+
+.embs-pub-card p {
+    font-size: 0.84rem;
+    color: var(--embs-muted);
+    line-height: 1.6;
+}
+
+.embs-pub-card__link {
+    flex-shrink: 0;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid var(--embs-border);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--embs-blue);
+    font-weight: 700;
+    transition: background var(--transition), color var(--transition), border-color var(--transition);
+}
+
+.embs-pub-card:hover .embs-pub-card__link {
+    background: var(--embs-blue);
+    border-color: var(--embs-blue);
+    color: var(--white);
+}
+
+/* ==============================
+   SECTION 5: MSIT STUDENT CHAPTER & JOIN CTA
+   ============================== */
+
+.embs-chapter__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 48px;
+    align-items: start;
+}
+
+.embs-chapter__steps {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.embs-step-card {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr);
+    gap: 18px;
+    padding: 22px 24px;
+    border-radius: 14px;
+    background: var(--embs-surface);
+    border: 1px solid var(--embs-border);
+}
+
+.embs-step-card__num {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: var(--embs-purple);
+    color: var(--white);
+    font-size: 0.95rem;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.embs-step-card:nth-child(2) .embs-step-card__num { background: var(--embs-blue); }
+.embs-step-card:nth-child(3) .embs-step-card__num { background: var(--embs-dark-teal); }
+
+.embs-step-card h3 {
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: var(--embs-ink);
+    margin-bottom: 6px;
+}
+
+.embs-step-card p {
+    font-size: 0.9rem;
+    color: var(--embs-muted);
+    line-height: 1.7;
+}
+
+/* Join / Resource Dark Banner */
+.embs-cta-panel {
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    padding: 44px 38px;
+    color: var(--white);
+    background: linear-gradient(140deg, #061D35 0%, #004E7C 52%, #5F1B69 100%);
+}
+
+.embs-cta-panel__helix {
+    position: absolute;
+    right: 26px;
+    bottom: 24px;
+    width: 72px;
+    opacity: 0.28;
+    pointer-events: none;
+}
+
+.embs-cta-panel__content {
+    position: relative;
+    z-index: 2;
+}
+
+.embs-cta-panel__eyebrow {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 2.2px;
+    text-transform: uppercase;
+    color: #8ED8F8;
+    margin-bottom: 14px;
+}
+
+.embs-cta-panel h3 {
+    font-size: clamp(1.5rem, 2.6vw, 2.05rem);
+    font-weight: 800;
+    line-height: 1.25;
+    margin-bottom: 14px;
+}
+
+.embs-cta-panel p {
+    font-size: 0.94rem;
+    line-height: 1.8;
+    color: rgba(255, 255, 255, 0.86);
+    margin-bottom: 26px;
+}
+
+.embs-cta-panel__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 28px;
+}
+
+.embs-cta-panel__resources {
+    padding-top: 22px;
+    border-top: 1px solid rgba(255, 255, 255, 0.16);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.embs-cta-panel__resources a {
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #C7EAFB;
+    border-bottom: 1px solid rgba(199, 234, 251, 0.4);
+    padding-bottom: 3px;
+    transition: color var(--transition), border-color var(--transition);
+}
+
+.embs-cta-panel__resources a:hover {
+    color: var(--white);
+    border-color: var(--white);
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+   ============================== */
+
+@media (max-width: 1024px) {
+    .embs-hero__container,
+    .embs-overview__grid,
+    .embs-chapter__grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 40px;
+    }
+
+    .embs-pillars__grid,
+    .embs-domains__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .embs-hero {
+        min-height: auto;
+        padding: 118px 6% 74px;
+    }
+
+    .embs-hero__helix {
+        display: none;
+    }
+
+    .embs-hero__spiral {
+        width: 260px;
+        right: -90px;
+        top: 22%;
+        opacity: 0.28;
+    }
+
+    .embs-hero__card {
+        padding: 28px 24px;
+    }
+
+    .embs-section {
+        padding: 72px 6%;
+    }
+
+    .embs-pillars__grid,
+    .embs-domains__grid,
+    .embs-pubs__grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .embs-subnav__inner {
+        padding: 0 6%;
+    }
+
+    .embs-subnav__back {
+        display: none;
+    }
+
+    .embs-identity-card__lockup {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .embs-identity-card__lockup-embs {
+        width: min(100%, 210px);
+    }
+
+    .embs-identity-card__lockup-ieee {
+        width: min(100%, 125px);
+    }
+
+    .embs-identity-card__divider {
+        width: 56px;
+        height: 1.5px;
+    }
+}
+
+@media (max-width: 480px) {
+    .embs-hero__stats {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .embs-btn {
+        width: 100%;
+    }
+
+    .embs-cta-panel {
+        padding: 32px 24px;
+    }
+}
