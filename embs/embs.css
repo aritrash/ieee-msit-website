@@ -42,7 +42,12 @@ body.page-embs {
 }
 
 .page-embs .navbar__logo {
-    margin-left: -8px;
+    width: auto;
+    max-width: min(440px, 64vw);
+    max-height: 112px;
+    object-fit: contain;
+    object-position: left center;
+    margin-left: -6px;
 }
 
 /* ==============================
@@ -342,9 +347,10 @@ body.page-embs {
 .embs-subnav__links {
     display: flex;
     align-items: center;
-    gap: 28px;
+    gap: 22px;
     overflow-x: auto;
     scrollbar-width: none;
+    min-width: 0;
 }
 
 .embs-subnav__links::-webkit-scrollbar {
@@ -353,7 +359,7 @@ body.page-embs {
 
 .embs-subnav__link {
     white-space: nowrap;
-    font-size: 0.84rem;
+    font-size: 0.81rem;
     font-weight: 700;
     color: var(--embs-muted);
     padding: 18px 0;
@@ -389,6 +395,7 @@ body.page-embs {
     position: relative;
     padding: 96px 7%;
     overflow: hidden;
+    scroll-margin-top: 64px;
 }
 
 .embs-section--light {
@@ -865,7 +872,119 @@ body.page-embs {
 }
 
 /* ==============================
-   SECTION 5: MSIT STUDENT CHAPTER & JOIN CTA
+   SECTION 5: EXECUTIVE COMMITTEE
+   ============================== */
+
+.embs-team__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 26px;
+}
+
+.embs-member {
+    background: var(--embs-surface);
+    border: 1px solid var(--embs-border);
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition), background var(--transition);
+}
+
+.embs-member:hover {
+    transform: translateY(-4px);
+    background: var(--white);
+    border-color: var(--embs-purple-60);
+    box-shadow: 0 16px 32px rgba(6, 29, 53, 0.08);
+}
+
+.embs-member__photo {
+    position: relative;
+    width: 100%;
+    height: 210px;
+    background: var(--embs-navy);
+    overflow: hidden;
+}
+
+.embs-member__photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 600ms ease;
+}
+
+.embs-member:hover .embs-member__photo img {
+    transform: scale(1.04);
+}
+
+.embs-member__content {
+    padding: 22px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.embs-member h3 {
+    color: var(--embs-ink);
+    font-size: 1.05rem;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.embs-member__role {
+    color: var(--embs-purple);
+    font-size: 0.78rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin-bottom: 10px;
+}
+
+.embs-member p {
+    color: var(--embs-muted);
+    font-size: 0.88rem;
+    line-height: 1.65;
+    margin-bottom: 16px;
+    flex: 1;
+}
+
+.embs-member__socials {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.embs-member__social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border: 1px solid var(--embs-border);
+    border-radius: 8px;
+    background: var(--white);
+    color: var(--embs-muted);
+    transition: background var(--transition), color var(--transition), border-color var(--transition), transform var(--transition);
+}
+
+.embs-member__social-link img,
+.embs-member__social-link svg {
+    width: 18px;
+    height: 18px;
+    display: block;
+}
+
+.embs-member__social-link:hover {
+    background: var(--embs-purple);
+    border-color: var(--embs-purple);
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+/* ==============================
+   SECTION 6: MSIT STUDENT CHAPTER & JOIN CTA
    ============================== */
 
 .embs-chapter__grid {
@@ -887,7 +1006,7 @@ body.page-embs {
     gap: 18px;
     padding: 22px 24px;
     border-radius: 14px;
-    background: var(--embs-surface);
+    background: var(--white);
     border: 1px solid var(--embs-border);
 }
 
@@ -1010,12 +1129,28 @@ body.page-embs {
     }
 
     .embs-pillars__grid,
-    .embs-domains__grid {
+    .embs-domains__grid,
+    .embs-team__grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .embs-subnav__links {
+        gap: 16px;
+    }
+
+    .embs-subnav__back {
+        display: none;
     }
 }
 
 @media (max-width: 768px) {
+    .page-embs .navbar__logo {
+        width: auto;
+        max-width: min(220px, 62vw);
+        max-height: 64px;
+        margin-left: -4px;
+    }
+
     .embs-hero {
         min-height: auto;
         padding: 118px 6% 74px;
@@ -1042,7 +1177,8 @@ body.page-embs {
 
     .embs-pillars__grid,
     .embs-domains__grid,
-    .embs-pubs__grid {
+    .embs-pubs__grid,
+    .embs-team__grid {
         grid-template-columns: minmax(0, 1fr);
     }
 

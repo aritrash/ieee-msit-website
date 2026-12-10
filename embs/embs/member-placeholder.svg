@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 280" role="img" aria-label="Executive Committee member placeholder portrait">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061D35"/>
+      <stop offset="58%" stop-color="#005282"/>
+      <stop offset="100%" stop-color="#5E1D69"/>
+    </linearGradient>
+    <linearGradient id="silhouette" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="280" fill="url(#bg)"/>
+  <circle cx="330" cy="48" r="76" fill="#00A3E0" fill-opacity="0.10"/>
+  <circle cx="72" cy="240" r="90" fill="#772583" fill-opacity="0.18"/>
+  <!-- Minimal portrait silhouette -->
+  <circle cx="200" cy="108" r="42" fill="url(#silhouette)"/>
+  <path d="M116,252 C116,198 153,168 200,168 C247,168 284,198 284,252 Z" fill="url(#silhouette)"/>
+</svg>
